@@ -1,0 +1,34 @@
+# VLAN and IP Addressing Plan
+
+## VLAN Plan
+
+| VLAN ID | VLAN Name | Purpose | Subnet / CIDR | Default Gateway | DHCP Range |
+|--------:|-----------|---------|---------------|-----------------|------------|
+| <20> | <HR> | <PURPOSE> | <NETWORK>/<PREFIX> | <GATEWAY> | <START-IP> - <END-IP> |
+| <ID> | <NAME> | <PURPOSE> | <NETWORK>/<PREFIX> | <GATEWAY> | <START-IP> - <END-IP> |
+| <ID> | <NAME> | <PURPOSE> | <NETWORK>/<PREFIX> | <GATEWAY> | <START-IP> - <END-IP> |
+| <ID> | <NAME> | <PURPOSE> | <NETWORK>/<PREFIX> | <GATEWAY> | <START-IP> - <END-IP> |
+
+## Important Static Devices
+
+| Device | Role | IP Address | Default Gateway |
+|--------|------|------------|-----------------|
+| <DEVICE-NAME> | <ROLE> | <IP-ADDRESS> | <GATEWAY> |
+| <DEVICE-NAME> | <ROLE> | <IP-ADDRESS> | <GATEWAY> |
+| <DEVICE-NAME> | <ROLE> | <IP-ADDRESS> | <GATEWAY> |
+
+## Notes
+
+- End-user devices receive addresses through DHCP.
+- Servers and network devices use static IP addresses.
+- Each VLAN uses a separate subnet.
+- Staff and guest wireless networks use separate VLANs.
+
+
+
+
+| Device | Role | IP Address | Default Gateway |
+|--------|------|------------|-----------------|
+| DHCP-SERVER | DHCP service | 192.168.20.10 | 192.168.20.1 |
+| APPLICATION-SERVER | Application service | 192.168.20.20 | 192.168.20.1 |
+| CORE-1 | Core switch management | 192.168.99.2 | 192.168.99.1 |
